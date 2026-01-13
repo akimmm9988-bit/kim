@@ -1,0 +1,2 @@
+# kim
+KONTOL LU PECAH
